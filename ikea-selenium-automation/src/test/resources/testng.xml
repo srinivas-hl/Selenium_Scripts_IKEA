@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="IKEA Selenium Automation Suite" verbose="1">
+  <listeners>
+    <listener class-name="com.ikea.automation.listeners.TestListener"/>
+  </listeners>
+  <test name="IKEA Selenium Automation Tests">
+    <classes>
+      <class name="com.ikea.automation.tests.IkeaSearchTests"/>
+    </classes>
+  </test>
+</suite>
